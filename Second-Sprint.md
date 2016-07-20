@@ -1,4 +1,5 @@
-## UML:
+# DISCLAIMER - All Issue References Are Linked To A Private Repository -
+
 ## Backlog:
 ### [Correções da 1º Entrega](https://github.com/tecnico-softeng/es16tg_06-project/issues?q=milestone%3A%22Corre%C3%A7%C3%A3o+Entrega+1%22)
 
