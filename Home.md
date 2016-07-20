@@ -1,12 +1,12 @@
 ESOFT Grupo 06
 
-[Project UML](https://github.com/tecnico-softeng/es16tg_06-project/blob/master/info/myDrive.png)
+[Project UML](https://github.com/jmribeiro/MyDrive/blob/master/info/myDrive.png)
 
-[First Sprint](https://github.com/tecnico-softeng/es16tg_06-project/wiki/First-Sprint) **[COMPLETED]**
+[First Sprint](https://github.com/jmribeiro/MyDrive/wiki/First-Sprint) **[COMPLETED]**
 
-[Second Sprint](https://github.com/tecnico-softeng/es16tg_06-project/wiki/Second-Sprint) **[COMPLETED]**
+[Second Sprint](https://github.com/jmribeiro/MyDrive/wiki/Second-Sprint) **[COMPLETED]**
 
-[Third Sprint](https://github.com/tecnico-softeng/es16tg_06-project/wiki/Third-Sprint) **[COMPLETED]**
+[Third Sprint](https://github.com/jmribeiro/MyDrive/wiki/Third-Sprint) **[COMPLETED]**
 
 Members:
 
